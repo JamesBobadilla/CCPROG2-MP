@@ -1,0 +1,28 @@
+Shohoku: 0-1
+Sakuragi (10): 1/1/1 (1.0/1.0/1.0) 1 games
+Rukawa   (11): 1/1/1 (1.0/1.0/1.0) 1 games
+Akagi    (4): 1/1/1 (1.0/1.0/1.0) 1 games
+Mitsui   (14): 1/1/1 (1.0/1.0/1.0) 1 games
+Miyagi   (7): 1/1/1 (1.0/1.0/1.0) 1 games
+
+Kainan: 1-1
+Maki     (4): 3/2/2 (1.5/1.0/1.0) 2 games
+Jin      (6): 2/2/2 (1.0/1.0/1.0) 2 games
+Takasago (5): 2/2/2 (1.0/1.0/1.0) 2 games
+Kiyota   (10): 2/2/2 (1.0/1.0/1.0) 2 games
+Muto     (7): 2/2/2 (1.0/1.0/1.0) 2 games
+
+Ryonan: 2-0
+Sendoh   (7): 3/2/2 (1.5/1.0/1.0) 2 games
+Uozumi   (4): 2/2/2 (1.0/1.0/1.0) 2 games
+Fukuda   (13): 2/2/2 (1.0/1.0/1.0) 2 games
+Koshino  (6): 2/2/2 (1.0/1.0/1.0) 2 games
+Ikegami  (5): 3/2/2 (1.5/1.0/1.0) 2 games
+
+Shoyo: 0-1
+Fujima   (4): 1/1/1 (1.0/1.0/1.0) 1 games
+Hanagata (5): 1/1/1 (1.0/1.0/1.0) 1 games
+Nagasawa (6): 1/1/1 (1.0/1.0/1.0) 1 games
+Takagami (7): 1/1/1 (1.0/1.0/1.0) 1 games
+Hasegawa (8): 1/1/1 (1.0/1.0/1.0) 1 games
+
